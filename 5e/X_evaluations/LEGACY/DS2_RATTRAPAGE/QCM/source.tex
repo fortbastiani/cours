@@ -1,0 +1,183 @@
+\documentclass[12pt]{extarticle}
+
+\input{config/packages}
+\input{config/couleurs}
+\input{config/commandes}
+\input{config/environnements}
+
+% Set page layout after the config files
+\geometry{
+  paper=a4paper,
+  hmargin=1cm,
+  headheight=1cm,
+  headsep=.3cm,
+  footskip=0cm,
+  top=1.5cm,
+  left=1.3cm,
+  right=1.3cm,
+  bottom=1.5cm
+}
+
+%\geometry{hmargin=1cm,headheight=1cm,headsep=.3cm,footskip=0cm,top=1.5cm,bottom=1.5cm}
+
+\def\AMCotextReserved{\emph{(Reservé)}}
+\AMCopenOpts{boxframerule=0pt,boxframerulecol=red,framerule=0pt}
+\newdimen\AMCpostOquest\AMCpostOquest=-7mm
+\AMCformHSpace=.3em
+\def\AMCbeginQuestion#1#2{\textbf{(#1)\hspace{2mm}}}
+
+\begin{document}
+\exemplaire{2}{    
+
+% ---- Header ------
+\fbox{
+    \begin{minipage}{.43\linewidth}
+        \namefield{Nom: }
+        Prénom :\\
+        Date:
+    \end{minipage}
+}
+\hfill
+\begin{minipage}{.48\linewidth}
+    \AMCcodeGridInt[vertical=false]{etu}{2}
+\end{minipage}
+% ---- Fin Header ------
+
+\begin{exercicebox}[1 \hspace{5mm}\it{Statistiques}]
+        \begin{question}{qcmfrequence}\bareme{b=1}  
+            Sur 60 élèves, 12 font du sport en club. La fréquence vaut…
+            \begin{reponseshoriz}
+                \mauvaise{72}
+                \bonne{0,20}
+                \mauvaise{20}
+                \mauvaise{25}
+                \mauvaise{0,40}
+            \end{reponseshoriz}
+        \end{question}
+
+
+        \begin{question}{qcmmoyenne}\bareme{b=1}  
+            La moyenne de 10 ; 20 ; 17 ; 13 est…
+            \begin{reponseshoriz}
+                \bonne{15}
+                \mauvaise{10}
+                \mauvaise{12}
+                \mauvaise{15.5}
+                \mauvaise{13}
+            \end{reponseshoriz}
+        \end{question}
+
+        \begin{question}{qcmmoyennesomme}\bareme{b=1}  
+            Une série de 3 notes a pour moyenne 17. La somme des notes vaut…
+            \begin{reponseshoriz}
+                \bonne{51}
+                \mauvaise{14}
+                \mauvaise{17}
+                \mauvaise{39}
+                \mauvaise{20}
+            \end{reponseshoriz}
+        \end{question}
+
+        \begin{minipage}{0.4\textwidth}
+            \includegraphics[width=\textwidth]{images/diagramme_barre.png}
+        \end{minipage}
+        \hfill
+        \begin{minipage}{0.6\textwidth}
+
+            \begin{question}{qcmdiagramme}\bareme{b=1}  
+                Fréquence des matchs durant lesquels 1 seul but a été marqué :
+                \begin{reponseshoriz}
+                    \bonne{0.25}
+                    \mauvaise{7}
+                    \mauvaise{28}
+                    \mauvaise{24}
+                \end{reponseshoriz}
+            \end{question}
+
+            \begin{question}{qcmdiagramme2}\bareme{b=1}  
+                Nombre de matchs où l’équipe a marqué moins de 3 buts : 
+                \begin{reponseshoriz}
+                    \bonne{20}
+                    \mauvaise{5}
+                    \mauvaise{8}
+                    \mauvaise{9}
+                \end{reponseshoriz}
+            \end{question}
+
+        \end{minipage}
+
+\end{exercicebox}
+
+\begin{exercicebox}[2 \hspace{5mm}\it{Opérations}]
+
+    \begin{question}{qcmpriodiv}\bareme{b=1}  
+        \begin{minipage}{0.20\textwidth}
+        $100\times 10 \div5$ vaut...
+        \end{minipage}
+        \hfill
+        \begin{minipage}{0.7\textwidth}
+        \begin{reponseshoriz}
+            \mauvaise{50}
+            \mauvaise{5}
+            \bonne{200}
+            \mauvaise{150}
+        \end{reponseshoriz}
+        \end{minipage}
+    \end{question}
+
+    \begin{question}{qcmpriomultiadd}\bareme{b=1}  
+        \begin{minipage}{0.20\textwidth}
+            $3-1+2\times5+2$ vaut…
+        \end{minipage}
+        \hfill
+        \begin{minipage}{0.7\textwidth}
+            \begin{reponseshoriz}
+                \mauvaise{16}
+                \mauvaise{22}
+                \mauvaise{17}
+                \bonne{14}
+            \end{reponseshoriz}
+        \end{minipage}
+    \end{question}
+
+    \begin{question}{prez}    
+          Dans un calcul ne contenant que des additions et des soustractions, on
+          effectue d'abord...
+          \begin{reponses}
+              \mauvaise{les multiplications et divisions}
+              \mauvaise{les opérations les plus à droite}
+              \bonne{les opérations de gauche à droite}
+              \mauvaise{l'opération avec le plus grand nombre}
+          \end{reponses}
+    \end{question}
+
+    \begin{question}{qcmprioparentheses}\bareme{b=1}
+        \begin{minipage}{0.20\textwidth}
+            $(11+19)\times3$ vaut…
+        \end{minipage}
+        \hfill
+        \begin{minipage}{0.60\textwidth}
+            \begin{reponseshoriz}
+                \mauvaise{68}
+                \bonne{90}
+                \mauvaise{24}
+                \mauvaise{19}
+            \end{reponseshoriz}
+        \end{minipage}
+    \end{question}
+
+
+    \begin{question}{qcmvocab}\bareme{b=1}  
+        La somme du produit de 3 par le quotient de 4 par 6  s'écrit
+        \begin{reponseshoriz}
+            \bonne{$3\times4\div6$}
+            \mauvaise{$4\div(6+3)$}
+            \mauvaise{$3+6\div4$}
+            \mauvaise{$4\times(3+6)$}
+        \end{reponseshoriz}
+    \end{question}
+
+\end{exercicebox}
+
+}   
+\end{document}

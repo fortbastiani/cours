@@ -1,0 +1,151 @@
+\section{Rappel de 6ème}
+\subsection{Vocabulaire et triangles particuliers}
+\begin{voc}
+	\begin{minipage}{0.68\textwidth}
+		Le triangle ABC a:
+		\begin{itemize}
+			\item trois sommets: \answer{A, B, C}
+			\item trois côtés: \answer{[AB], [BC] et [AC]}
+			\item trois angles \answer{$\widehat{ABC}$, $\widehat{ABC}$ et
+			      $\widehat{ABC}$}
+			      \begin{itemize}
+				      \item On note les angles avec trois
+				            lettres, la
+				            lettre du milieu
+				            correspond au sommet de l'angle
+			      \end{itemize}
+
+		\end{itemize}
+	\end{minipage}
+	\hfill
+	\begin{minipage}{0.28\textwidth}
+		\includegraphics[width=\textwidth]{ASSETS/ABC_first.png}
+	\end{minipage}
+
+	\begin{itemize}
+		\item \bb{Périmètre}: \answer{Somme des longueurs des trois
+			      côtés.}
+		\item \bb{Coté opposé au sommet A}: \answer{côté qui ne passe
+			      pas par A.}
+	\end{itemize}
+
+\end{voc}
+
+\begin{definition}[(Triangles particuliers)]
+	\begin{itemize}
+		\item Un \bb{triangle isocèle} a \answer{deux côtés de même
+			      longueur.}
+		      \begin{itemize}
+			      \item leur sommet commun est le \answer{sommet
+				            principal}, le
+			            troisième côté est \answer{la base}.
+		      \end{itemize}
+		\item Un \bb{triangle équilatéral} a \answer{ses trois côtés de
+			      même longueur}
+		\item Un \bb{triangle rectangle} a \answer{un angle droit}.
+		      C'est
+		      à dire un angle de mesure \answer{$90^\circ$}
+		      \begin{itemize}
+			      \item \ii{BCN rectangle en N} veut dire que
+			            l'angle droit est en N.
+		      \end{itemize}
+		\item Un \bb{triangle rectangle isocèle} a \answer{un angle
+			      droit et deux côtés
+			      égaux.}
+	\end{itemize}
+	Un triangle sans aucune de ces propriétés est un triangle
+	\answer{quelconque}.
+\end{definition}
+\begin{exe}[(Triangles particuliers et codage)]
+	\includegraphics[width=\textwidth]{ASSETS/triangles_particuliers.jpg}
+
+\end{exe}
+
+\begin{convention}[(Codage)]
+	\begin{itemize}
+		\item Des côtés marqués du même petit signe ont la même
+		      longueur.
+		\item Des angles marqués du même petit signe ont la même
+		      mesure.
+		\item Un petit carré marque un angle droit.
+	\end{itemize}
+\end{convention}
+\begin{attention}
+	On lit la nature sur le codage ou sur les mesures, \bb{jamais à
+		l'oeil}.
+\end{attention}
+\subsection{Construction d'un triangle et inégalité triangulaire}
+
+\begin{method}[(Construire un triangle à partir de trois longueurs)]
+	Avant de construire un triangle je dois \bb{toujours} \answer{faire
+		un dessin à main levée au brouillon} en reportant \answer{les
+		grandeurs
+		connues et le codage.} Au propre on suit alors les étapes
+	suivantes :
+	\begin{enumerate}
+		\item On trace un premier côté à la règle.
+		      \\
+
+		      \includegraphics[width=0.3\textwidth]{ASSETS/3_longueurs_1.png}
+		\item on trace un arc de cercle partant d'une des extrémité du
+		      premier côté
+		      \\
+
+		      \includegraphics[width=0.3\textwidth]{ASSETS/3_longueurs_2.png}
+		\item on trace un deuxième arc de cercle partant de l'autre
+		      extrémité et on place le troisième sommet à
+		      l'intersection des
+		      arcs de cercles.
+		      \\
+
+		      \includegraphics[width=0.3\textwidth]{ASSETS/3_longueurs_3.png}
+		\item On trace le triangle et on vérifie les trois longueurs.
+		      \\
+
+		      \includegraphics[width=0.3\textwidth]{ASSETS/3_longueurs_4.png}
+	\end{enumerate}
+
+\end{method}
+\begin{exo}
+	\begin{enumerate}
+		\item Tracer un triangle ABC tel que AB=3cm, BC=6cm, AC=4cm.
+		\item Tracer un triangle JLM isocèle en J tel que JL=5cm et
+		      LM=8cm
+		\item Essayer de tracer un triangle EFG tel que EF=8cm, FG=3cm
+		      et EG=4cm. Que constate-t-on?
+	\end{enumerate}
+\end{exo}
+
+\subsubsection{Inégalité triangulaire et constructibilité d'un triangle.}
+\begin{theorem}
+	Trois longueurs positives permettent de construire un triangle si,
+	et seulement si, la plus grande longueur est strictement inférieure
+	à la somme des deux autres.
+\end{theorem}
+\begin{method}[(Constructibilité à partir des longueurs)]
+	\begin{enumerate}
+		\item Ranger les grandeurs par ordre croissant.
+		\item Additionner les deux plus petites.
+		\item Conclure
+		      \begin{enumerate}
+			      \item Si la somme des deux plus petites longueurs
+			            est strictement supérieure à la plus grande
+			            longueur: Le triangle est constructible.
+			      \item Si elle est inférieure ou égale: Le
+			            triangle n'est pas constructible.
+		      \end{enumerate}
+	\end{enumerate}
+\end{method}
+\begin{exe}
+	Le triangle ABC tel que AB=5cm, BC=12cm, AC=6cm. Est-il constructible?
+	\newline
+	\newline
+	\newline
+	\begin{enumerate}
+		\item On range les grandeurs par ordre croissant :
+		      \answer{AB=5cm, AC=6cm, BC=12cm.}
+		\item On calcule \answer{AB+AC = 5 + 6 = 11.}
+		\item Or \answer{$11<12$, donc le triangle n'est pas
+			      constructible.} 
+	\end{enumerate}
+\end{exe}
