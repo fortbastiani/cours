@@ -9,6 +9,7 @@
 \newcommand{\m}{\,\mathrm{m}}
 
 \newcommand{\reponse}[1]{\boxed{#1}}
+\newcommand{\video}[1]{\href{#1}{\emoji{movie-camera}}}
 
 % ============================================================
 % TABLEAUX
@@ -54,31 +55,49 @@
 \newlength{\answerwidth}
 
 
-\newcommand{\answer}[2][VertClair]{%
+\makeatletter
+
+% Commande pour les réponses courtes et mathématiques
+\newcommand{\answer}[2][Vert]{%
     \ifmmode
-        \settowidth{\answerwidth}{$\displaystyle #2$}%
         \ifanswers
-            {\setlength{\fboxsep}{0pt}%
-             \colorbox{#1}{$\displaystyle #2$}}%
+            {\color{#1}#2}%
         \else
+            \settowidth{\answerwidth}{$\displaystyle #2$}%
             \makebox[0pt][l]{%
-                \makebox[\answerwidth][l]{%
+                \makebox[1.5\answerwidth][l]{%
                     \leaders\hbox to 0.5em{\hss.\hss}\hfill
                 }%
             }%
             \phantom{#2}%
         \fi
     \else
-        \settowidth{\answerwidth}{#2}%
         \ifanswers
-            \hl[#1]{#2}%
+            {\color{#1}#2}%
         \else
-            \makebox[\answerwidth][l]{%
-                \leaders\hbox to 0.5em{\hss.\hss}\hfill
-            }%
+            \settowidth{\answerwidth}{#2}%
+            \leavevmode
+            \answerlongdots{\dimexpr\answerwidth+\answerwidth/2\relax}%
         \fi
     \fi
 }
+
+% Génération de pointillés sécables
+\newcommand{\answerlongdots}[1]{%
+    \ifdim#1>0pt
+        \ifdim#1>0.5em
+            \hbox to 0.5em{\hss.\hss}%
+            \penalty0
+            \answerlongdots{\dimexpr#1-0.5em\relax}%
+        \else
+            \hbox to #1{\hss.\hss}%
+        \fi
+    \fi
+}
+
+
+\makeatother
+
 
 
 \newcommand{\graphanswer}[1]{%

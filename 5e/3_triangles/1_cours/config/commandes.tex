@@ -15,87 +15,112 @@
 % ============================================================
 
 \newcommand{\ligneentete}{%
-    \rowcolor{Bleu}%
-    \color{white}\bfseries
+	\rowcolor{Bleu}%
+	\color{white}\bfseries
 }
 
 \newcommand{\entete}[1]{%
-    \cellcolor{Bleu}\color{white}\bb{#1}%
+	\cellcolor{Bleu}\color{white}\bb{#1}%
 }
 
-
 \NewDocumentCommand{\hl}{O{JauneClair}m}{%
-  \tcbox[
-    on line,
-    colback=#1,
-    colframe=#1,
-    boxrule=0pt,
-    arc=4pt,
-    left=0pt,
-    right=0pt,
-    top=1pt,
-    bottom=1pt
-  ]{#2}%
+	\tcbox[
+		on line,
+		colback=#1,
+		colframe=#1,
+		boxrule=0pt,
+		arc=4pt,
+		left=0pt,
+		right=0pt,
+		top=1pt,
+		bottom=1pt
+	]{#2}%
 }
 
 \NewDocumentCommand{\hlb}{O{JauneClair}m}{%
-  \tcbox[
-    on line,
-    colback=#1,
-    colframe=#1,
-    boxrule=0pt,
-    arc=4pt,
-    left=0pt,
-    right=0pt,
-    top=1pt,
-    bottom=1pt
-    ]{\bb{#2}}%
+	\tcbox[
+		on line,
+		colback=#1,
+		colframe=#1,
+		boxrule=0pt,
+		arc=4pt,
+		left=0pt,
+		right=0pt,
+		top=1pt,
+		bottom=1pt
+	]{\bb{#2}}%
 }
 
 \newlength{\answerwidth}
 
-\newcommand{\answer}[2][VertClair]{%
-    \ifmmode
-        \settowidth{\answerwidth}{$\displaystyle #2$}%
-        \ifanswers
-            {\setlength{\fboxsep}{0pt}%
-             \colorbox{#1}{$\displaystyle #2$}}%
+\makeatletter
+
+\newcommand{\answerdots}[1]{%
+    \ifdim#1>0pt
+        \ifdim#1>0.5em
+            \hbox to 0.5em{\hss.\hss}%
+            \expandafter\answerdots
+                \expandafter{\dimexpr#1-0.5em\relax}%
         \else
-            \setlength{\answerwidth}{1.5\answerwidth}%
+            \hbox to #1{\hss.\hss}%
+        \fi
+    \fi
+}
+
+\makeatletter
+
+% Commande pour les réponses courtes et mathématiques
+\newcommand{\answer}[2][Vert]{%
+    \ifmmode
+        \ifanswers
+            {\color{#1}#2}%
+        \else
+            \settowidth{\answerwidth}{$\displaystyle #2$}%
             \makebox[0pt][l]{%
-                \makebox[\answerwidth][l]{%
+                \makebox[1.5\answerwidth][l]{%
                     \leaders\hbox to 0.5em{\hss.\hss}\hfill
                 }%
             }%
             \phantom{#2}%
         \fi
     \else
-        \settowidth{\answerwidth}{#2}%
         \ifanswers
-            \hl[#1]{#2}%
+            {\color{#1}#2}%
         \else
-            \setlength{\answerwidth}{1.5\answerwidth}%
-            \makebox[\answerwidth][l]{%
-                \leaders\hbox to 0.5em{\hss.\hss}\hfill
-            }%
+            \settowidth{\answerwidth}{#2}%
+            \leavevmode
+            \answerlongdots{\dimexpr\answerwidth+\answerwidth/2\relax}%
         \fi
     \fi
 }
 
-\newcommand{\graphanswer}[1]{%
-    \ifanswers
-        #1%
-    \else
-        0%
+% Génération de pointillés sécables
+\newcommand{\answerlongdots}[1]{%
+    \ifdim#1>0pt
+        \ifdim#1>0.5em
+            \hbox to 0.5em{\hss.\hss}%
+            \penalty0
+            \answerlongdots{\dimexpr#1-0.5em\relax}%
+        \else
+            \hbox to #1{\hss.\hss}%
+        \fi
     \fi
 }
 
 
-\newcommand*{\arret}[1]{%
-    \ifthenelse{%
-        \equal{#1}{\CLASSE}%
-    }%
-    {\end{document}}%
+\makeatother
+
+\newcommand{\graphanswer}[1]{%
+	\ifanswers
+		#1%
+	\else
+		0%
+	\fi
 }
 
-
+\newcommand*{\arret}[1]{%
+	\ifthenelse{%
+		\equal{#1}{\CLASSE}%
+	}%
+	{\end{document}}%
+}

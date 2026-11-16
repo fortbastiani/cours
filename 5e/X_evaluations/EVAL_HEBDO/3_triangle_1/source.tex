@@ -1,162 +1,67 @@
-\documentclass[12pt]{extarticle}
+\documentclass[11pt]{extarticle}
 
 \input{config/packages}
 \input{config/couleurs}
-\input{config/commandes}
 \input{config/environnements}
 \input{config/preamble}
+\input{config/commandes}
 
 \begin{document}
-\exemplaire{30}{    
 
-% ---- Header ------
-\fbox{
-    \begin{minipage}{.43\linewidth}
-        \namefield{Nom: }
-        Prénom :\\
-        Date:
-    \end{minipage}
+\exemplaire{30}{
+	Nom et prénom :\hfill Date:\hspace{2cm} \\
+
+	\AMCcodeGridInt[vertical=false]{etu}{2}
+
+	\begin{question}{regle-des-180-deg}
+		La somme des mesure des angles d'un triangle vaut
+		\begin{reponseshoriz}
+			\bonne{$180^\circ$}
+			\mauvaise{$90^\circ$}
+			\mauvaise{$45^\circ$}
+			\mauvaise{$360^\circ$}
+		\end{reponseshoriz}
+	\end{question}
+
+	\begin{question}{troisème-angle}
+		Deux angles d'un triangle mesurent $75^\circ$ et $65^\circ$.Le
+		troisième mesure...
+		\begin{reponseshoriz}
+			\bonne{$40^\circ$}
+			\mauvaise{$10^\circ$}
+			\mauvaise{$50^\circ$}
+			\mauvaise{$30^\circ$}
+		\end{reponseshoriz}
+	\end{question}
+
+	\begin{question}{opposé}
+		Dans un triangle FGH le côté opposé à l'angle $\widehat{FHG}$
+		est :
+		\begin{reponseshoriz}
+			\bonne{[FG]}
+			\mauvaise{[FH]}
+			\mauvaise{[GH]}
+			\mauvaise{$\widehat{FGH}$}
+		\end{reponseshoriz}
+	\end{question}
+
+	\begin{question}{constructibilité}
+		On cherche à construire un triangle dont les côtés mesurent
+		5cm,
+		5cm
+		et 11cm.
+		\begin{reponses}
+			\bonne{Ce n'est pas possible.}
+			\mauvaise{On obtient un triangle plat.}
+			\mauvaise{On obtient un triangle isocèle.}
+			\mauvaise{On obtient un triangle rectangle.}
+		\end{reponses}
+	\end{question}
+
+	\begin{question}{ouverte}
+		Tracer le triangle PNJ isocèle en P tel que PN=6cm, NJ=4cm.
+		(Faire apparaître le brouillon au dos de cette feuille.)
+		\AMCOpen{lines=3,dots=false}{\bonne{}\bareme{1}}
+	\end{question}
 }
-\hfill
-\begin{minipage}{.48\linewidth}
-    \AMCcodeGridInt[vertical=false]{etu}{2}
-\end{minipage}
-% ---- Fin Header ------
-
-\begin{exercicebox}[1 \hspace{5mm}\it{Statistiques}]
-        \begin{question}{qcmfrequence}
-            Sur 40 élèves, 10 font du sport en club. La fréquence vaut…
-            \begin{reponseshoriz}
-                \mauvaise{0,10}
-                \bonne{0,25}
-                \mauvaise{4,0}
-                \mauvaise{10}
-                \mauvaise{0,40}
-            \end{reponseshoriz}
-        \end{question}
-
-
-        \begin{question}{qcmmoyenne}
-            La moyenne de 7 ; 9 ; 14 ; 10 est…
-            \begin{reponseshoriz}
-                \bonne{10}
-                \mauvaise{9}
-                \mauvaise{40}
-                \mauvaise{11}
-                \mauvaise{23}
-            \end{reponseshoriz}
-        \end{question}
-
-        \begin{question}{qcmmoyennesomme}
-            Une série de 6 notes a pour moyenne 12. La somme des notes vaut…
-            \begin{reponseshoriz}
-                \bonne{72}
-                \mauvaise{12}
-                \mauvaise{60}
-                \mauvaise{18}
-                \mauvaise{2}
-            \end{reponseshoriz}
-        \end{question}
-
-        \begin{minipage}{0.4\textwidth}
-            \includegraphics[width=\textwidth]{images/diagramme_barre.png}
-        \end{minipage}
-        \hfill
-        \begin{minipage}{0.6\textwidth}
-
-            \begin{question}{qcmdiagramme}
-                Nombre de matchs joués dans la saison :
-                \begin{reponseshoriz}
-                    \bonne{28}
-                    \mauvaise{9}
-                    \mauvaise{6}
-                    \mauvaise{7}
-                \end{reponseshoriz}
-            \end{question}
-
-            \begin{question}{qcmdiagramme2}
-                Nombre de matchs où l’équipe a marqué au moins 3 buts : 
-                \begin{reponseshoriz}
-                    \bonne{8}
-                    \mauvaise{5}
-                    \mauvaise{20}
-                    \mauvaise{9}
-                \end{reponseshoriz}
-            \end{question}
-
-        \end{minipage}
-
-\end{exercicebox}
-
-\begin{exercicebox}[2 \hspace{5mm}\it{Opérations}]
-
-    \begin{question}{qcmpriodiv}
-        \begin{minipage}{0.20\textwidth}
-        $45\div9\div5$ vaut...
-        \end{minipage}
-        \hfill
-        \begin{minipage}{0.7\textwidth}
-        \begin{reponseshoriz}
-            \mauvaise{25}
-            \mauvaise{5}
-            \bonne{1}
-            \mauvaise{0,2}
-        \end{reponseshoriz}
-        \end{minipage}
-    \end{question}
-
-    \begin{question}{qcmpriomultiadd}
-        \begin{minipage}{0.20\textwidth}
-            $3\times4+2\times5$ vaut…
-        \end{minipage}
-        \hfill
-        \begin{minipage}{0.7\textwidth}
-            \begin{reponseshoriz}
-                \mauvaise{70}
-                \mauvaise{26}
-                \mauvaise{50}
-                \bonne{22}
-            \end{reponseshoriz}
-        \end{minipage}
-    \end{question}
-
-    \begin{question}{prez}    
-          Dans un calcul sans parenthèses, on effectue d'abord…
-          \begin{reponses}
-              \bonne{les multiplications et divisions}
-              \mauvaise{les additions et soustractions}
-              \mauvaise{les opérations de gauche à droite}
-              \mauvaise{l'opération avec le plus grand nombre}
-          \end{reponses}
-    \end{question}
-
-    \begin{question}{qcmprioparentheses}
-        \begin{minipage}{0.20\textwidth}
-            $(4+6)\times2$ vaut…
-        \end{minipage}
-        \hfill
-        \begin{minipage}{0.60\textwidth}
-            \begin{reponseshoriz}
-                \mauvaise{16}
-                \bonne{20}
-                \mauvaise{14}
-                \mauvaise{12}
-            \end{reponseshoriz}
-        \end{minipage}
-    \end{question}
-
-
-    \begin{question}{qcmvocab}
-        La somme du quotient de 4 par 6 et de 3 s'écrit
-        \begin{reponseshoriz}
-            \bonne{$4\div6+3$}
-            \mauvaise{$4\div(6+3)$}
-            \mauvaise{$3+6\div4$}
-            \mauvaise{$4\times(3+6)$}
-        \end{reponseshoriz}
-    \end{question}
-
-\end{exercicebox}
-
-}   
 \end{document}

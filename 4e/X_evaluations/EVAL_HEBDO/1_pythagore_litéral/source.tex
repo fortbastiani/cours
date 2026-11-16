@@ -1,0 +1,91 @@
+\documentclass[11pt]{extarticle}
+
+\input{config/packages}
+\input{config/couleurs}
+\input{config/environnements}
+\input{config/preamble}
+\input{config/commandes}
+
+\begin{document}
+
+\exemplaire{24}{
+	Nom et prénom :\hfill Date:\hspace{2cm} \\
+
+	\AMCcodeGridInt[vertical=false]{etu}{2}
+
+	\begin{question}{simplifier1}
+		$3\times x$ s'écrit aussi
+		\begin{reponseshoriz}
+			\mauvaise{$x+3$}
+			\bonne{$3x$}
+			\mauvaise{$x^3$}
+			\mauvaise{$x3$}
+		\end{reponseshoriz}
+	\end{question}
+
+	\begin{question}{simplifier2}
+		L'écriture simplifiée de $x\times y \times 3$ est
+		\begin{reponseshoriz}
+			\bonne{$3xy$}
+			\mauvaise{$3x+3y$}
+			\mauvaise{$3\times x + y$}
+			\mauvaise{$3(xy)$}
+		\end{reponseshoriz}
+	\end{question}
+
+	\begin{question}{carré-de-a}
+		$a\times1\times a$ s'écrit
+		\begin{reponseshoriz}
+			\bonne{$a^2$}
+			\mauvaise{$2\times a$}
+			\mauvaise{$2a$}
+			\mauvaise{$a$}
+		\end{reponseshoriz}
+	\end{question}
+
+	\begin{question}{programme}
+		Quelle expression traduit le programme suivant : choisir n; soustraire
+		2; multiplier par 6?
+		\begin{reponseshoriz}
+			\bonne{6(n-2)}
+			\mauvaise{$n-2\times 6$}
+			\mauvaise{6-2n}
+			\mauvaise{6n-2}
+		\end{reponseshoriz}
+	\end{question}
+
+	\begin{question}{substitution}
+		Pour $u=19$ l'expression $J = 13 - u$ vaut
+		\begin{reponseshoriz}
+			\bonne{-6}
+			\mauvaise{6}
+			\mauvaise{4}
+			\mauvaise{32}
+		\end{reponseshoriz}
+	\end{question}
+
+	\begin{question}{substitution2}
+		Pour m=2 l'expression $M = m + m^3$  vaut
+		\begin{reponseshoriz}
+			\bonne{10}
+			\mauvaise{8}
+			\mauvaise{6}
+			\mauvaise{-8}
+		\end{reponseshoriz}
+	\end{question}
+
+	    \begin{questionmult}{ouverte}
+	
+	        \begin{minipage}{0.48\textwidth}
+	            \includegraphics[width=\textwidth]{images/triangle.png}
+	        \end{minipage}
+	        \hfill
+	        \begin{minipage}{0.48\textwidth}
+	            Calculer EH. Donner la valeur exacte ainsi qu'une valeur approchée
+	            au mm. (\bb{Rédiger au dos de cette feuille})
+	            \newline
+	            \AMCOpen{lines=0,dots=false}{\bonne{1}\bareme{1}\bonne{2}\bareme{1}\bonne{3}\bareme{1}\bonne{4}\bareme{1}}
+	        \end{minipage}
+		\end{questionmult}
+}
+\end{document}

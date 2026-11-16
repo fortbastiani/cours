@@ -1,0 +1,76 @@
+\documentclass[12pt]{extarticle}
+
+\input{config/packages}
+\input{config/couleurs}
+\input{config/commandes}
+\input{config/environnements}
+\input{config/preamble}
+
+\begin{document}
+
+\exemplaire{1}{
+    \fbox{
+		\begin{minipage}{.43\linewidth}
+            \namefield{Nom: \hspace{5cm}}
+			Prénom:\\
+			Date:
+		\end{minipage}
+	}
+	\hfill
+	\begin{minipage}{.48\linewidth}
+		\AMCcodeGridInt[vertical=false]{etu}{2}
+	\end{minipage}
+    \vspace{1cm}
+
+		\begin{question}{regle-des-180-deg}
+            La somme des angles d'un triangle vaut
+			\begin{reponseshoriz}
+				\bonne{$180^\circ$}
+				\mauvaise{$90^\circ$}
+				\mauvaise{$45^\circ$}
+				\mauvaise{$360^\circ$}
+			\end{reponseshoriz}
+		\end{question}
+
+		\begin{question}{troisème-angle}
+            Deux angles d'un triangle mesurent $75^\circ$ et $65^\circ$.Le
+            troisième mesure...
+			\begin{reponseshoriz}
+				\bonne{$40^\circ$}
+				\mauvaise{$10^\circ$}
+				\mauvaise{$50^\circ$}
+				\mauvaise{$30^\circ$}
+			\end{reponseshoriz}
+		\end{question}
+
+
+		\begin{question}{opposé}
+            Dans un triangle FGH le côté opposé à l'angle $\widehat{FHG}$ est :
+			\begin{reponseshoriz}
+                \bonne{[FG]}
+				\mauvaise{[FH]}
+				\mauvaise{[GH]}
+				\mauvaise{$\widehat{FGH}$}
+			\end{reponseshoriz}
+		\end{question}
+
+        \begin{question}{constructibilité}
+            On cherche à construire un triangle dont les côtés mesurent 5cm, 5cm
+            et 11cm.  
+            \begin{reponses}
+                \bonne{Ce n'est pas possible.}
+                \mauvaise{On obtient un triangle plat.}
+                \mauvaise{On obtient un triangle isocèle.}
+                \mauvaise{On obtient un triangle rectangle.}
+            \end{reponses}
+        \end{question}
+
+        \begin{question}{ouverte}
+            Tracer le triangle PNJ isocèle en P tel que PN=6cm, NJ=4cm. \bb{Faire
+            apparaître le brouillon au dos de cette feuille.}
+        \end{question}
+        \vspace{1cm}
+
+}
+
+\end{document}

@@ -1,11 +1,14 @@
 \section{Angles et triangles}
 \subsection{Somme des angles}
-\begin{prop}
+\begin{prop}[\hfill
+    \href{https://youtu.be/7XAffsX2cAA?list=PLVUDmbpupCaqW33IMWG2n_73O4Jy7GEse&t=485}{\emoji{movie-camera}}(8:05
+    à 16:05)]
 	La somme des mesures des angles d'un triangle est égale à
 	$\answer{180^\circ}$
 \end{prop}
 
-\begin{method}
+\begin{method}[\hfill\href{https://www.youtube.com/watch?v=x0UA6kbiDcM}{\emoji{movie-camera}}
+    (pour aller plus loin : \href{https://www.youtube.com/watch?v=7cMDjPpQhoc}{\emoji{movie-camera}})]
 	\begin{minipage}{0.38\textwidth}
 		\includegraphics[width=\textwidth]{ASSETS/ABC.png}
 	\end{minipage}
@@ -19,7 +22,7 @@
 		\begin{itemize}
 			\item Dans le triangle ABC, on connaît les mesures de
 			      deux angles. Leur somme est égale à:
-                  \[40^\circ + 80^\circ = 120^\circ\]
+			      \[40^\circ + 80^\circ = 120^\circ\]
 			\item La somme des mesures des trois angles d'un
 			      triangle est égale
 			      à $180^\circ$
@@ -43,72 +46,145 @@
 \subsection{Triangles particuliers et angles}
 \includegraphics[width=\textwidth]{ASSETS/triangle_particulier_et_angles.png}
 
-\arret{5F}
 \subsection{Constructibilité d'un triangle en fonction des angles}
-\begin{method}[(Constructibilité en fonction des angles)]
-	Pour savoir si un triangle est constructible à partir des mesures de
-	ses
-	angles on distingue deux cas.
+
+\begin{theorem}
+	Un triangle n'est constructible que si la somme de ses angles est égale
+	à $180^\circ$.
+\end{theorem}
+\begin{exe}
 	\begin{itemize}
-		\item \bb{Cas 1} : On connait 2 angles.
+		\item Peut-on construire un triangle TPE tel que
+		      $\widehat{TPE}=90^\circ$,
+		      $\widehat{PET}=70^\circ$ et $\widehat{ETP}=50^\circ$ ?
 		      \begin{itemize}
-			      \item Si leur somme est strictement inférieure à
-			            $180^\circ$ le
-			            triangle est constructible sinon il ne
-			            l'est pas.
+			      \item \answer{Non car
+                      $\widehat{TPE}+\widehat{PET}+\widehat{ETP}=90^\circ+70^\circ+50^\circ=210^\circ$\
+			            et la somme des mesures des angles d'un triangle\
+				            doit être égale à $180^\circ$.}
+
 		      \end{itemize}
-		\item \bb{Cas 2} : On connait 3 angles.
+		\item Peut-on construire un triangle OUI tel que
+		      $\widehat{OUI}=30^\circ$,
+		      $\widehat{IOU}=50^\circ$ et $\widehat{OIU}=100^\circ$ ?
 		      \begin{itemize}
-			      \item  Si leur somme vaut $180^\circ$ le triangle
-			            est constructible
-			            sinon il
-			            ne l'est pas.
+			      \item \answer{Oui car\
+				            $\widehat{OUI}+\widehat{IOU}+\widehat{OIU}=30^\circ+50^\circ+100^\circ=180^\circ$}\\
 		      \end{itemize}
 	\end{itemize}
-\end{method}
+\end{exe}
 
-\begin{method}[(Construire un triangle en utilisant un angle et deux longueurs)]
-	\begin{itemize}
-		\item \bb{Cas 1: L'angle est entre les côtés de longueur connue}
-		      \begin{enumerate}
-			      \item On trace un des côtés dont on connait la longueur
-                  \item A l'aide du rapporteur, on mesure l'angle connu et on
-                      trace une droite.
-                  \\
-
-                  \includegraphics[width=0.3\textwidth]{ASSETS/angle1.png}
-			      \item On place le sommet manquant sur la droite en mesurant à
-                      la règle la deuxième longueur connue.
-		      \end{enumerate}
-	\end{itemize}
-\end{method}
-
-\begin{method}[(Construire un triangle en utilisant deux angles et une longueur)]
-    \begin{enumerate}
-        \item On trace le côté dont on connait la longueur.
-        \item A l'aide du rapporteur, on mesure l'un des deux angles
-            connus et on trace une droite passant par l'un des sommets
-        \\
-
-        \includegraphics[width=0.3\textwidth]{ASSETS/angle1.png}
-        \item A l'aide du rapporteur, on mesure l'autre angle
-            connu et on trace une droite passant par l'autre sommet.
-        \\
-
-        \includegraphics[width=0.3\textwidth]{ASSETS/angle2.png}
-        \item On place le sommet manquant à l'interseciton des deux
-            droites.
-        \\
-
-        \includegraphics[width=0.3\textwidth]{ASSETS/angle3.png}
-    \end{enumerate}
-\end{method}
 \begin{exo}
-	\begin{itemize}
-		\item Tracer un triangle rectangle HJK, rectangle en J tel que
-		      HJ=8cm,
-		      JK=5cm.
-	\end{itemize}
+    Déterminer si on peut construire les triangles suivants :
+    \begin{itemize}
+        \item Un triangle dont les angles sont $90^\circ$, $10^\circ$, $80^\circ$
+        \item Un triangle CGT, rectangle en T tel que
+            $\widehat{TCG}=\widehat{TGC}=50^\circ$ 
+        \item Un triangle TZR, isocèle en R, tel que
+            $\widehat{TZR}=\widehat{TRZ}=70^\circ$ 
+    \end{itemize}
 \end{exo}
 
+\subsection{Construction d'un triangle à partir des angles}
 
+%\begin{method}[(Construire un triangle en utilisant un angle et deux
+%		longueurs)]
+%	\begin{itemize}
+%		\item \bb{Cas 1: L'angle est entre les côtés de longueur
+%			      connue}
+%		      \begin{enumerate}
+%			      \item On trace un des côtés dont on connait la
+%			            longueur
+%			      \item A l'aide du rapporteur, on mesure l'angle
+%			            connu et on
+%			            trace une droite.
+%			            \\
+%
+%			            \includegraphics[width=0.3\textwidth]{ASSETS/angle1.png}
+%			      \item On place le sommet manquant sur la droite
+%			            en mesurant à
+%			            la règle la deuxième longueur connue.
+%		      \end{enumerate}
+%	\end{itemize}
+%\end{method}
+
+\begin{method}[(Construire un triangle en utilisant deux angles et une
+    longueur)\hfill \href{https://www.youtube.com/watch?v=tX-vhEtJJzY&list=PLVUDmbpupCaqW33IMWG2n_73O4Jy7GEse&index=4}{\emoji{movie-camera}}]
+	\begin{enumerate}
+		\item On trace le côté dont on connait la longueur.
+		\item A l'aide du rapporteur, on mesure l'un des deux angles
+		      connus et on trace une droite passant par l'un des
+		      sommets
+		      \\
+
+		      \includegraphics[width=0.3\textwidth]{ASSETS/angle1.png}
+		\item A l'aide du rapporteur, on mesure l'autre angle
+		      connu et on trace une droite passant par l'autre sommet.
+		      \\
+
+		      \includegraphics[width=0.3\textwidth]{ASSETS/angle2.png}
+		\item On place le sommet manquant à l'interseciton des deux
+		      droites.
+		      \\
+
+		      \includegraphics[width=0.3\textwidth]{ASSETS/angle3.png}
+	\end{enumerate}
+\end{method}
+\begin{remarque}
+    Si l'un des angles connus n'est pas à l'extremité de la longueur connue, on
+    utilise la règle des $180^\circ$ pour calculer l'angle manquant et on
+    utilise la méthode ci-dessus. 
+\end{remarque}
+
+\begin{method}[(Construire un triangle à partir de deux longueurs et d'un angle)]
+    \bb{Cas 1} : Les deux longueurs sont adjacentes à l'angle connu.
+    \href{https://www.youtube.com/watch?v=6mFBqacFzws&list=PLVUDmbpupCaqW33IMWG2n_73O4Jy7GEse&index=3}{\emoji{movie-camera}}
+    \vspace{5mm}
+
+    \begin{minipage}{0.48\textwidth}
+        \includegraphics[width=\textwidth]{ASSETS/2long1ang.png}
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.48\textwidth}
+        \bb{Tracer le triangle ABC}
+        \begin{enumerate}
+            \item Tracer [BC]
+            \item A l'aide du rapporteur, mesurer l'angle $\widehat{BCA}$ et
+                tracer la droite (AC) au crayon à papier.
+            \item Mesurer la longueur AC=7cm et placer le point A.
+            \item Tracer le triangle.
+        \end{enumerate}
+    \end{minipage}
+    \vspace{1cm}
+
+    \bb{Cas 2} : On connait une longueur adjacente et la longueur du côté opposé
+    à l'angle.
+    \vspace{5mm}
+
+    \begin{minipage}{0.48\textwidth}
+        \includegraphics[width=\textwidth]{ASSETS/2long1ang_cas2.png}
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.48\textwidth}
+        \begin{enumerate}
+            \item Tracer JK.
+            \item A l'aide du rapporteur, mesurer l'angles $\widehat{KJI}$ et
+                tracer la droite (IJ) au crayon à papier.
+            \item A l'aide du compas écarté de KI=5cm et planté en K, tracer un
+                arc de cercle qui coupe la droite (IJ) au point I.
+            \item Une fois I placé, terminer de tracer le triangle.
+        \end{enumerate}
+        
+    \end{minipage}
+    
+\end{method}
+\arret{5F}
+%\href{www.google.com}{\emoji{movie-camera}}
+
+%\begin{exo}
+%	\begin{itemize}
+%		\item Tracer un triangle rectangle HJK, rectangle en J tel que
+%		      HJ=8cm,
+%		      JK=5cm.
+%	\end{itemize}
+%\end{exo}

@@ -1,0 +1,28 @@
+\newlength{\mylen}
+\newtcolorbox{exe}[1][\unskip]{
+    colback=white,
+    colframe=Bleu,
+    boxrule=1pt,
+    arc=3mm,
+    title=\bb{Exercice #1}\AMCnumero{1},
+    left=2mm,
+    right=2mm,
+    top=2mm,
+    bottom=0mm
+}
+
+
+\newcounter{probleme}
+\newtcolorbox{probbox}[1][\unskip]{
+    colback=RougeClair,
+    colframe=Rouge,
+    boxrule=1pt,
+    arc=3mm,
+    title=\bb{Problème \stepcounter{probleme}\theprobleme #1}\AMCnumero{1},
+    left=5mm,
+    right=5mm,
+    top=2mm,
+    bottom=2mm
+}
+
+

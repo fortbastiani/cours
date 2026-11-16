@@ -52,16 +52,50 @@
     ]{\bb{#2}}%
 }
 
-\newcommand{\answer}[2][VertClair]{%
-    \ifanswers
-        \hl[#1]{#2}%
+\makeatletter
+
+\newlength{\answerwidth}
+% Commande pour les réponses courtes et mathématiques
+\newcommand{\answer}[2][Vert]{%
+    \ifmmode
+        \ifanswers
+            {\color{#1}#2}%
+        \else
+            \settowidth{\answerwidth}{$\displaystyle #2$}%
+            \makebox[0pt][l]{%
+                \makebox[1.5\answerwidth][l]{%
+                    \leaders\hbox to 0.5em{\hss.\hss}\hfill
+                }%
+            }%
+            \phantom{#2}%
+        \fi
     \else
-        \settowidth{\dimen0}{$\displaystyle #2$}%
-        \makebox[\dimexpr1.5\dimen0\relax][l]{%
-            \leaders\hbox to 0.5em{\hss.\hss}\hfill
-        }%
+        \ifanswers
+            {\color{#1}#2}%
+        \else
+            \settowidth{\answerwidth}{#2}%
+            \leavevmode
+            \answerlongdots{\dimexpr\answerwidth+\answerwidth/2\relax}%
+        \fi
     \fi
 }
+
+% Génération de pointillés sécables
+\newcommand{\answerlongdots}[1]{%
+    \ifdim#1>0pt
+        \ifdim#1>0.5em
+            \hbox to 0.5em{\hss.\hss}%
+            \penalty0
+            \answerlongdots{\dimexpr#1-0.5em\relax}%
+        \else
+            \hbox to #1{\hss.\hss}%
+        \fi
+    \fi
+}
+
+
+\makeatother
+
 
 
 
