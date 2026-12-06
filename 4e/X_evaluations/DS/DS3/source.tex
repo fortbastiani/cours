@@ -1,0 +1,168 @@
+\documentclass[12pt]{extarticle}
+
+\input{config/packages}
+\input{config/preamble}
+\input{config/couleurs}
+\input{config/commandes}
+\input{config/environnements}
+
+%\geometry{hmargin=1cm,headheight=1cm,headsep=.3cm,footskip=0cm,top=1.5cm,bottom=1.5cm}
+
+\begin{document}
+
+\exemplaire{24}{
+
+	% ---- Header ------
+	\fbox{
+		\begin{minipage}{.40\linewidth}
+			\namefield{Nom: }
+			Prénom :\\
+			Date:
+		\end{minipage}
+	}
+	\hfill
+	\begin{minipage}{.48\linewidth}
+		\AMCboxStyle{size=1.7ex,down=.2ex}
+		\AMCcodeGridInt[vertical=false]{etu}{2}
+	\end{minipage}
+	% ---- Fin Header ------
+
+	\newcommand{\hpt}[1]{
+		\AMCboxStyle{shape=square,color=black,size=1.8ex,down=.2ex}
+		\begin{minipage}{2ex}
+			\jepasse
+			\begin{question}{##1}\bareme{b=0.5}
+				\begin{reponseshoriz}
+					\bonne{}
+				\end{reponseshoriz}
+			\end{question}
+		\end{minipage}
+	}
+	\newcommand{\pt}[1]{
+		\AMCboxStyle{shape=oval,color=black,size=2ex,down=.2ex}
+		\begin{minipage}{2ex}
+			\jepasse
+			\begin{question}{##1}\bareme{b=1}
+				\begin{reponseshoriz}
+					\bonne{}
+				\end{reponseshoriz}
+			\end{question}
+		\end{minipage}
+	}
+
+	\begin{exo}[1\it{(Simplification et substitution)}
+			\hfill\pt{simp1}\hpt{simp1.5}\hpt{simp2}
+			\pt{subst1}\pt{subst2}\hpt{subst2.5}\hpt{subst3}
+		]
+
+		\begin{enumerate}
+			\item Simplifier les expressions suivantes
+			      $$A=6\times a \hspace{1cm} B=3\times(y+3)
+				      \hspace{1cm}
+				      C=x\times9
+				      \hspace{1cm} D=2.5\times4 \times b$$
+			\item Calculer la valeur de l'expression $A=4\times x
+				      -5$ pour
+			      $x=3$
+			\item Calculer la valeur de l'expression $B=y^2-3$ pour
+			      $x=6$
+			\item Calculer la valeur de l'expression $C=5x+3y+2$
+			      pour $x=2$ et
+			      $y=3$
+		\end{enumerate}
+	\end{exo}
+
+	\noindent
+	\begin{minipage}[t]{0.57\textwidth}
+
+		\begin{exo}[2\hfill\pt{prog1}\pt{prog2}\hpt{prog2.5}\hpt{prog3}]
+            On considère le programme de calcul suivant :
+			\begin{itemize}
+				\item Choisir un nombre.
+				\item Ajouter 50.
+				\item Soustraire le double du nombre de départ.
+				\item Multiplier par 2.
+			\end{itemize}
+			\bb{1)} Donner le résultat du programme si on prend 12 comme nombre
+            de départ.
+
+            \bb{2)} Ecrire une expression qui donne le résultat de
+			ce programme de calcul si on choisit le nombre $x$ au
+			départ.
+		\end{exo}
+	\end{minipage}\hfill
+	\begin{minipage}[t]{0.42\textwidth}
+		\begin{exo}[3\hfill\pt{dis1}\pt{dis2}\pt{dis3}\hpt{dis3.5}\hpt{dis4}]
+			\bb{Développer} les expressions suivantes à
+			l'aide de la formule de distributivité:
+			\begin{itemize}
+				\item $A=3\times(x+4)$
+				\item $B=2\times(10-y)$
+				\item $C=(-2)\times(z-8)$
+			\end{itemize}
+			En utilisant la distributivité, \bb{calculer} :
+			\begin{itemize}
+				\item $A=17\times99$
+                \item $B=15.7\times 32 + 15.7\times 68$
+			\end{itemize}
+		\end{exo}
+	\end{minipage}
+	\par
+
+	\begin{exo}[4\it{(Egalités et équations)}
+			\hfill\pt{eq1}\pt{eq2}\pt{eq3}\pt{eq4}\hpt{eq4.5}\hpt{eq5}]
+		\begin{enumerate}
+			\item L'égalité $2x-6=x+2$ est-elle vérifiée pour $x=8$
+			      ?
+			      \bb{Justifier.}
+			\item Le nombre $-2$ est-il solution de l'équation
+			      $y^2=y+8$? \bb{Justifier}
+			\item Résoudre les équations suivantes:
+			      \begin{enumerate}
+				      \item $x+11=7$
+				      \item $4y=10$
+				      \item $10z+4=9$
+			      \end{enumerate}
+		\end{enumerate}
+	\end{exo}
+
+    \begin{exo}[5
+        \it{(Périmètre)}\hfill\pt{peri1}\pt{peri2}\hpt{peri2.5}\hpt{peri3}]
+        \begin{minipage}{0.48\textwidth}
+            \includegraphics[width=\textwidth]{images/peri.png}
+        \end{minipage}
+        \hfill
+        \begin{minipage}{0.48\textwidth}
+            \begin{enumerate}
+                \item Ecrire une expression qui donne le périmètre de la figure
+                    ci-contre en fonction de a.
+                \item Simplifier cette expression.
+                \item Calculer le périmètre pour $a=4cm$.
+            \end{enumerate}
+            
+        \end{minipage}
+    \end{exo}
+}
+\end{document}
+
+%Bareme exact
+%### Exo 1
+%1. 0.5pt par expression
+%2. 1pt
+%3. 1pt
+%4. 1pt
+%-0.5 sur la rédaction 
+%### Exo 2
+%1) 1.5pt sur l'expression en x
+%2) 1.5pt pour 12
+%### Exo 3
+%0.5pt par développement
+%0.5pt par calcul
+%### Exo 4
+%1) 1pt 
+%2) 1pt
+%3) 1pt par eq
+%### Exo 5
+%1) 1pt expression
+%2) 1pt simplifier
+%3) 1pt calcul

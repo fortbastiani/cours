@@ -1,0 +1,100 @@
+\documentclass[11pt]{extarticle}
+
+\input{config/packages}
+\input{config/couleurs}
+\input{config/environnements}
+\input{config/preamble}
+\input{config/commandes}
+
+\begin{document}
+
+\exemplaire{24}{
+	Nom et prénom :\hfill Date:\hspace{2cm} \\
+
+	\AMCcodeGridInt[vertical=false]{etu}{2}
+
+	\begin{question}{voc}
+		Deux suites de nombres sont dites proportionnelles si on
+		obtient l’une
+		en multipliant
+		l’autre par un même nombre non nul appelé
+		\begin{reponses}
+			\bonne{coefficient de proportionnalité.}
+			\mauvaise{coefficient multiplicateur.}
+			\mauvaise{produit en croix.}
+			\mauvaise{égalité des produits en croix.}
+		\end{reponses}
+	\end{question}
+
+        
+	\begin{question}{eg}
+		Dans le tableau ci-dessous, l'égalité des produits en croix s'écrit
+
+        \begin{minipage}{0.48\textwidth}
+		\begin{center}\begin{tabular}{|c|c|}
+				\hline
+				\textcolor{Rouge}{a} & \textcolor{Vert}{c}  \\
+				\hline
+				\textcolor{Bleu}{b}  & \textcolor{Jaune}{d} \\
+				\hline
+			\end{tabular}\end{center}
+        \end{minipage}
+        \hfill
+        \begin{minipage}{0.48\textwidth}
+		\begin{reponses}
+			\bonne{$a\times d=b\times c$}
+			\mauvaise{$a\times b=c\times d$}
+			\mauvaise{$a\times c=b\times d$}
+			\mauvaise{$c=\dfrac{a\times b}{d}$}
+		\end{reponses}
+        \end{minipage}
+	\end{question}
+
+    \hrule
+    \vspace{5mm}
+    \begin{minipage}{0.68\textwidth}
+        On considère le tableau de proportionnalité:
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.28\textwidth}
+        
+    \begin{center}\begin{tabular}{|c|c|c|}
+        \hline
+        3.6 & x & 36 \\ 
+        \hline
+        18   & 10   & y   \\ 
+        \hline
+    \end{tabular}\end{center}
+    \end{minipage}
+
+    \begin{question}{prod}
+        En utilisant le produit en croix on obtient x=
+        \begin{reponseshoriz}
+            \bonne{$2$}
+            \mauvaise{$1.8$}
+            \mauvaise{$64.8$}
+            \mauvaise{$20$}
+        \end{reponseshoriz}
+    \end{question}
+
+    \begin{question}{prod2}
+        $y=$
+        \begin{reponseshoriz}
+            \bonne{$180$}
+            \mauvaise{$7.2$}
+            \mauvaise{$28$}
+            \mauvaise{$20$}
+        \end{reponseshoriz}
+    \end{question}
+
+    \begin{question}{coeff}
+        Pour remplir la deuxième ligne on doit
+        \begin{reponses}
+            \bonne{multiplier la première ligne par $18\div3.6$}
+            \mauvaise{multiplier la première ligne par $3.6\div18$}
+            \mauvaise{diviser la première ligne par $3.6\div18$}
+            \mauvaise{diviser la première ligne par $18\div3.6$}
+        \end{reponses}
+    \end{question}
+}
+\end{document}

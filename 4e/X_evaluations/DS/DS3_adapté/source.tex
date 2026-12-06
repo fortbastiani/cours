@@ -1,0 +1,149 @@
+\documentclass[14pt]{extarticle}
+\input{config/packages}
+\input{config/preamble}
+\input{config/couleurs}
+\input{config/commandes}
+\input{config/environnements}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\renewcommand{\familydefault}{\sfdefault} % Use sans-serif as default
+
+\usepackage{arev}
+\usepackage{arevmath}
+
+\usepackage{multido}
+
+% Espacement général
+\usepackage{setspace}
+\setstretch{1.3}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5em}
+
+% Exercices : 1., 2., 3.
+\newlist{exercices}{enumerate}{1}
+\setlist[exercices,1]{
+	label=\textbf{\arabic*.},
+	leftmargin=*,
+	itemsep=1.2em
+}
+
+% Sous-questions : a), b), c)
+\newlist{sousquestions}{enumerate}{1}
+\setlist[sousquestions,1]{
+	label=\alph*),
+	leftmargin=2em,
+	itemsep=0.8em
+}
+
+% Lignes de réponse pointillées
+\newcommand{\rep}[1]{%
+	\par
+	\begingroup
+	\count255=0
+	\loop\ifnum\count255<#1
+	\advance\count255 by 1
+	\noindent\dotfill\par
+	\vspace{0.65cm}%
+	\repeat
+	\endgroup
+}
+
+\begin{document}
+
+\begin{center}
+	{\Large\textbf{Devoir surveillé 3 : Calcul Littéral}}
+\end{center}
+
+Nom : \rule{6cm}{0.4pt}
+\hfill Date : \rule{3cm}{0.4pt}
+
+\bb{Exercice 1}\\
+\bb{1)} Simplifier les expressions suivantes.
+\begin{itemize}
+	\item $A=6\times a=$ .....................
+	\item $B=3\times(y+3)= .....................$
+	\item $D=2.5\times4 \times b= .......................$
+\end{itemize}
+
+\vspace{1em}
+\begin{minipage}{0.48\textwidth}
+	\bb{2)} Calculer la valeur de l'expression $A=4\times x-5$ pour $x=3$\\
+	\rep{4}
+\end{minipage}
+\hfill
+\begin{minipage}{0.48\textwidth}
+	\bb{3)} Calculer la valeur de l'expression $B=y^2-3$ pour $x=6$\\
+	\rep{4}
+\end{minipage}
+
+\hrule
+\vspace{5mm}
+
+\bb{Exercice 2}\\
+On considère le programme de calcul suivant :
+\begin{itemize}
+	\item Choisir un nombre.
+	\item Ajouter 50.
+	\item Soustraire le double du nombre de départ.
+	\item Multiplier par 2.
+\end{itemize}
+\bb{1)} Donner le résultat du programme si on prend 12
+comme nombre de départ.
+\rep{3}
+\bb{2)} Ecrire une expression qui donne le résultat de
+ce programme de calcul si on choisit le nombre $x$ au
+départ.
+\rep{2}
+
+\bb{Exercice 3}\\
+\bb{1)} \bb{Développer} les expressions suivantes à
+l'aide de la \bb{formule de distributivité}:
+$A=3\times(x+4)$
+\rep{1}
+$B=2\times(10-y)$
+\rep{1}
+$C=(-2)\times(z-8)$
+\rep{1}
+
+\bb{2)} En utilisant la distributivité, \bb{calculer} :\\
+$A=17\times99$
+\rep{2}
+$B=15.7\times 32 + 15.7\times 68$
+\rep{2}
+
+\bb{Exercice 3}\\
+\bb{1)} L'égalité $2x-6=x+2$ est-elle vérifiée pour $x=8$ ? \bb{Justifier.}
+\rep{4}
+\bb{2)} Le nombre $-2$ est-il solution de l'équation $y^2=y+8$? \bb{Justifier}
+\rep{4}
+
+\bb{3)} Résoudre les équations suivantes:\\
+$x+11=7$
+\rep{4}
+$4y=10$
+\rep{4}
+$10z+4=9$
+\rep{4}
+
+\bb{Exercice 5}\\
+\begin{minipage}{0.48\textwidth}
+
+	\includegraphics[width=\textwidth]{images/peri.png}
+\end{minipage}
+\hfill
+\begin{minipage}{0.48\textwidth}
+
+	\bb{1)} Ecrire une expression qui donne le
+	périmètre de la figure
+	ci-contre en fonction de a.
+	\rep{2}
+\end{minipage}
+
+\bb{2)} Simplifier cette expression.
+\rep{1}
+
+\bb{3)} Calculer le périmètre pour $a=4cm$.
+\rep{3}
+
+\end{document}

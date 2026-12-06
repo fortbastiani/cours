@@ -1,0 +1,231 @@
+\section{Rappel de 5ème}
+\subsection{Expressions littérales}
+\begin{definition}
+	Une \bb{expression littérale} est un calcul dans lequel apparaît au
+	moins
+	une lettre représentant un nombre inconnu.
+	\\
+	\\
+	Ecrire un résultat \bb{en fonction de $x$} c'est écrire une expression
+	littérale contenant la lettre  $x$.
+\end{definition}
+
+\begin{exe}
+	\begin{minipage}{0.48\textwidth}
+		\begin{itemize}
+			\item $A=7\times a + 9$
+			\item $B=5\times b^2$
+		\end{itemize}
+	\end{minipage}
+	\hfill
+	\begin{minipage}{0.48\textwidth}
+		\begin{itemize}
+			\item $S=l\times L \div 2$
+			\item $P=2\times \pi \times R$
+		\end{itemize}
+	\end{minipage}
+\end{exe}
+
+\begin{convention}
+	Pour \bb{simplifier} l'écriture d'une expression littérale, on peut
+	\bb{supprimer le
+		signe $\times$} devant une lettre ou une parenthèse.
+	\\
+	\\
+	Cas particuliers à connaître:
+	\begin{itemize}
+		\item $1 \times x = x \times 1 = x$
+		\item $0 \times x = x \times 0 = 0$
+	\end{itemize}
+\end{convention}
+
+\begin{exe}
+	\begin{minipage}{0.48\textwidth}
+		\begin{align*}
+			A= & 7\times a + 9 \\
+			=  & \answer{7a+9}
+		\end{align*}
+	\end{minipage}
+	\hfill
+	\begin{minipage}{0.48\textwidth}
+		\begin{align*}
+			E= & 5\times x+7\times(3\times x + 9) \\
+			=  & \answer{5x+7(3x + 9)}
+		\end{align*}
+	\end{minipage}
+\end{exe}
+
+\begin{attention}
+	Lorsque deux nombres, connus ou inconnus se suivent, sans signe pour
+	indiquer l'opération réalisée, il s'agit forcément d'une multiplication
+	cachée.
+\end{attention}
+
+\begin{exe}
+	$5x=5\times x$;\hspace{2cm}$xy=x\times y$;\hspace{2cm}$12a^2=12\times a
+		\times a$
+\end{exe}
+\begin{exo}
+    Simplifier les écritures suivantes:
+    \begin{itemize}
+        \item $A=8\times a$
+        \item $B=3+7\times b$
+        \item $C=4\times a\times(4+2)$
+    \end{itemize}
+    Faire apparaître toutes les multiplications dans les calculs suivants :
+    \begin{itemize}
+        \item $D=4(2a+3)$
+        \item $E=2x+y^2$
+        \item $F=5x+7(3x+9x^2)$
+    \end{itemize}
+\end{exo}
+
+\subsection{Substitution}
+\subsubsection{Avec une expression littérale}
+\begin{definition}
+	Dans une expression littérale, une \bb{substitution} consiste à
+	\bb{remplacer}
+	chaque lettre par sa \bb{valeur} pour pouvoir \bb{calculer} cette
+	expression.
+\end{definition}
+
+\begin{exe}
+	\bb{Calculer $A=x+5$ pour $x=10$}
+	\\
+	\\
+	On remplace le $x$ par la valeur 10:
+	\begin{align*}
+		A & = \answer{x+5}  \\
+		  & = \answer{10+5} \\
+		  & = \answer{15}
+	\end{align*}
+\end{exe}
+
+\begin{exo}
+	Calculer
+	\begin{itemize}
+		\item $H=5+x$ pour $x=-8$
+		\item $J=u-13$ pour $u=19$
+		\item $K=(-3)\times 2x$ pour $x=-1$
+		\item $M=m+ m^3$ pour $m=2$
+	\end{itemize}
+\end{exo}
+
+\subsubsection{Avec un programme de calculs}
+\begin{method}[Traduire un programme de calculs en expression littérale]
+	Pour traduire un programme de calcul sous forme d'expression littérale,
+	il
+	faut:
+	\begin{enumerate}
+		\item Choisir une lettre qui représente le nombre initial (en
+		      général
+		      $x$)
+		\item Faire l'opération indiquée à chaque étape en utilisant la
+		      lettre
+		      choisie à l'étape 1.
+	\end{enumerate}
+\end{method}
+
+\begin{exe}
+	Choisir un nombre, le multiplier par 10, ajouter 14, prendre la
+	moitié du résultat et soustraire le nombre de départ.
+	\begin{enumerate}
+		\item On choisit $x$
+		\item On multiplie par 10: \answer{$10\times x$}
+		\item On ajoute 14: \answer{$10\times x+7$}
+		\item On prend la moitié du résultat: \answer{$(10\times
+				      x+7)\div2$}
+		\item On soustrait le nombre de départ: \answer{$(10\times
+				      x+7)\div2-x$}
+	\end{enumerate}
+
+\end{exe}
+
+\begin{exo}
+	\begin{minipage}{0.48\textwidth}
+		Programme 1
+		\begin{itemize}
+			\item Choisir un nombre.
+			\item Le multiplier par 5.
+			\item Soustraire 4 à ce produit.
+			\item Écrire le résultat.
+		\end{itemize}
+
+	\end{minipage}
+	\begin{minipage}{0.48\textwidth}
+		Programme 2
+		\begin{itemize}
+			\item Choisir un nombre.
+			\item L'élever au carré.
+			\item Soustraire 5 au résultat.
+			\item Multiplier par 3.
+		\end{itemize}
+	\end{minipage}
+\end{exo}
+
+\subsection{Tester une égalité}
+\begin{voc}
+	\begin{itemize}
+		\item Une \bb{égalité} est une expression mathématiques
+		      contenant le
+		      symbole $=$.
+		\item Une \bb{équation} est une égalité contenant une
+		      \bb{inconnue}.
+		\item Les deux côtés d'une égalité sont appelés \answer{membre
+			      de
+			      gauche
+			      et membre de droite}.
+		\item \bb{Résoudre une équation} c'est chercher et trouver la
+		      valeur de
+		      l'inconnue.
+		\item La \bb{solution} est la valeur de l'inconnue.
+	\end{itemize}
+\end{voc}
+
+\begin{method}[(Tester une égalité)]
+	Pour tester une égalité pour une certaine valeur de $x$, on calcul
+	chaque
+	membre \bb{séparément} (s'il faut faire un calcul) en remplaçant chaque
+	lettre $x$ par sa valeur.
+	\\
+	\\
+	Si les résultats sont identiques, alors cette valeur de $x$ est
+	\bb{solution}, sinon $x$ n'est pas solution.
+\end{method}
+
+\begin{exe}
+	Remarque: Il existe deux formulations de la consigne.
+	\begin{itemize}
+		\item L'égalité $2x-1=3$ est-elle vérifiée si x=2?
+		      \begin{enumerate}
+			      \item On calcule le membre de gauche :
+			            $2\times2-1 = 3$
+			      \item Le membre de droite est déjà calculé
+			      \item Les deux membres ont la même valeur, donc
+			            l'égalité est
+			            vérifiée.
+		      \end{enumerate}
+		\item Le nombre 5 est-il solution de l'équation $4x-1=3x+3$?
+		      \begin{enumerate}
+			      \item On calcule le membre de gauche:
+			            $4x-1=4\times
+				            5-1=20-1=19$
+			      \item On calcule le membre de droite:
+			            $3x+3=3\times
+				            5+3=15+4=18$
+			      \item $18\neq19$ donc les deux membres ne sont
+			            pas égaux, donc
+			            5 n'est pas
+			            solution de l'équation $4x-1=3x+3$.
+		      \end{enumerate}
+	\end{itemize}
+\end{exe}
+
+\begin{exo}
+	\begin{itemize}
+		\item L'égalité $2x-4=8$ est-elle vérifiée pour x=5?
+		\item Le nombre de 3 est-il solution de l'équation $4a=17-5$?
+		\item Le nombre de 5 est-il solution de l'équation $x+7=2x+4$?
+	\end{itemize}
+\end{exo}
+

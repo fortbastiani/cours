@@ -52,6 +52,16 @@
     bottom=1pt
     ]{\bb{#2}}%
 }
+
+\newcommand{\answerblock}[2][Vert]{%
+	\ifanswers
+		{
+            \color{#1}
+            #2
+        }%
+	\else
+	\fi
+}
 \newlength{\answerwidth}
 
 

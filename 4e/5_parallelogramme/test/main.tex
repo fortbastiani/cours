@@ -1,0 +1,48 @@
+\documentclass[12pt,a4paper]{article}
+
+\def\niveau{4ème}
+\def\numchap{5}
+\def\titre{Parallélogrammes}
+\def\soustitre{}
+
+\input{config/preamble}
+
+% Define the macros
+\long\def\questmode#1{#1}
+\makeatletter
+
+\long\def\ignoreflag{%
+    \@makeother\{%
+    \@makeother\}%
+    \xignore}
+
+\long\def\xignore#1\questmode#2{%
+    \catcode`\{\@ne
+    \catcode`\}\tw@
+    \afterassignment\xxquestmode\toks@\bgroup}
+
+\long\def\xxquestmode{%
+    \the\toks@\ignoreflag}
+
+\long\def\questmode#1{%
+    \ifx\ignoreflag\relax
+        \expandafter\@gobble
+    \else
+        \expandafter\@firstofone
+    \fi
+    {#1}%
+}
+
+\makeatother
+
+\begin{document}
+
+% Case 1: \ignoreflag is relaxed (content inside \questmode is hidden)
+\let\ignoreflag\relax
+This text is visible. \questmode{This text is hidden.} This text is visible.
+
+% Case 2: \ignoreflag is active (content inside \questmode is shown)
+\ignoreflag
+This text is visible. \questmode{This text is shown.} This text is visible.
+
+\end{document}
